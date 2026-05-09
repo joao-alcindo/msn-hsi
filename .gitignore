@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual envs
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project: large data and run artifacts (not for the repo)
+hsi_airborne/
+output/
+log/
+logs/
+embeddings/
+downstream/
+comparison/
+nohup.out
+*.npy
+*.pth
+*.ckpt
+*.pt
+*.tif
+*.tiff
+*.zip
